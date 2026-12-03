@@ -16,12 +16,12 @@ jobs:
     outputs:
       continue_build: ${{ steps.continue_build_check.outputs.continue_build_choice }}
       iperf3_tag: ${{ steps.continue_build_check.outputs.iperf3_tag }}
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-26.04-arm
 
     steps:
       # Checkout the code
       - name: Checkout code
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
